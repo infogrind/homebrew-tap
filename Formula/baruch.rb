@@ -3,8 +3,8 @@ class Baruch < Formula
 
   desc "Rule-based backup of a Synology NAS to several drives, docked one at a time"
   homepage "https://github.com/infogrind/baruch"
-  url "https://github.com/infogrind/baruch/archive/refs/tags/v0.3.2.tar.gz"
-  sha256 "ef155bf84ff1cbafecaed054a48479eb2420a19667c28cd9330a6420fc6dad74"
+  url "https://github.com/infogrind/baruch/archive/refs/tags/v0.3.3.tar.gz"
+  sha256 "6d5dc1596f66054bac32c5c3cd6ffce48db4b49b135d51c7818ce3b153055f54"
   license "MIT"
 
   depends_on "libyaml"
