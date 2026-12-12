@@ -40,4 +40,5 @@ Available Formulae:
 * `sva-form` – Monthly SVA Zürich hourly payslips (Stundenlohnabrechnung) and year-end summary
 * `taxcalc` – Estimate Swiss income and wealth taxes (Kanton Zürich + direkte Bundessteuer)
 * `tomp4` – Convert video files to MP4 with sensible ffmpeg settings
+* `trackprune` – Remove unwanted audio tracks from Matroska files without re-encoding
 * `videoinfo` – Display video stream info (codec)
