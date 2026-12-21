@@ -3,8 +3,8 @@ class Pftoynab < Formula
 
   desc "Convert PostFinance CSV account exports into YNAB's file-based import format"
   homepage "https://github.com/infogrind/pftoynab"
-  url "https://github.com/infogrind/pftoynab/archive/refs/tags/v0.12.0.tar.gz"
-  sha256 "4e21c5e59437339b97097433c310dbd9c6d3840a3d27a9dac543e3960ea72320"
+  url "https://github.com/infogrind/pftoynab/archive/refs/tags/v0.13.0.tar.gz"
+  sha256 "e813af600abfcf6db43ef1e6ad9a55bc496a196822043490af964c3ba0be93c9"
   license "MIT"
 
   depends_on "python@3.13"
