@@ -3,8 +3,8 @@ class Pythonformula < Formula
 
   desc "Convert a Python uv.lock file to a Homebrew formula dependency format"
   homepage "https://github.com/infogrind/pythonformula"
-  url "https://github.com/infogrind/pythonformula/archive/refs/tags/v1.3.3.tar.gz"
-  sha256 "c4d6e7a9ae3824bbf7e9872429a1f73f349f0587077ab86db981e7d54181aaa1"
+  url "https://github.com/infogrind/pythonformula/archive/refs/tags/v1.3.4.tar.gz"
+  sha256 "1540b62f9e2d035aab73ba911feaa8f05d4e6883a5cb2457eb3aa1dabca27153"
   license "MIT"
 
   depends_on "python@3.13"
