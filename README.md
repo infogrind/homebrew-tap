@@ -37,6 +37,7 @@ Available Formulae:
 * `pftoynab` – Convert PostFinance CSV account exports into YNAB's file-based import format
 * `pythonformula` – Convert a Python `uv.lock` file to a Homebrew formula dependency format
 * `spotify_playlist` – Create a Spotify playlist from MP3 directories or M3U playlists
+* `subocr` – Convert the image-based (PGS) subtitles of a movie to SRT with OCR
 * `sva-form` – Monthly SVA Zürich hourly payslips (Stundenlohnabrechnung) and year-end summary
 * `taxcalc` – Estimate Swiss income and wealth taxes (Kanton Zürich + direkte Bundessteuer)
 * `tomp4` – Convert video files to MP4 with sensible ffmpeg settings
