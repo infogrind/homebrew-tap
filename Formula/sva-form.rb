@@ -3,8 +3,8 @@ class SvaForm < Formula
 
   desc "Monthly SVA Zürich hourly payslips (Stundenlohnabrechnung) and year-end summary"
   homepage "https://github.com/infogrind/sva-form"
-  url "https://github.com/infogrind/sva-form/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "0bcc443dcc7fbbb2e759508843362fa415aa64e9fb24fcdc770276255e455376"
+  url "https://github.com/infogrind/sva-form/archive/refs/tags/v0.4.0.tar.gz"
+  sha256 "acf2f6aa003a880a597c20dce26e7b6d50e95b5cb0eb6dddbf2126472d448352"
   license "MIT"
 
   depends_on "python@3.13"
